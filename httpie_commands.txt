@@ -1,0 +1,37 @@
+# httpie_commands.txt
+
+# 1. Signup
+http POST :3001/signup username=testuser email=test@example.com password=password123 password_confirmation=password123
+
+# 2. Login (get token from response)
+http POST :3001/auth/login email=test@example.com password=password123
+
+# 3. List all todos
+http GET :3001/todos Authorization:"Bearer <TOKEN>"
+
+# 4. Create new todo
+http POST :3001/todos title="My Todo" description="Test description" Authorization:"Bearer <TOKEN>"
+
+# 5. Show specific todo
+http GET :3001/todos/1 Authorization:"Bearer <TOKEN>"
+
+# 6. Update todo
+http PUT :3001/todos/1 title="Updated title" Authorization:"Bearer <TOKEN>"
+
+# 7. Delete todo
+http DELETE :3001/todos/1 Authorization:"Bearer <TOKEN>"
+
+# 8. Create todo item
+http POST :3001/todos/1/items content="First item" done:=false Authorization:"Bearer <TOKEN>"
+
+# 9. Show todo item
+http GET :3001/todos/1/items/1 Authorization:"Bearer <TOKEN>"
+
+# 10. Update todo item
+http PUT :3001/todos/1/items/1 content="Updated item" done:=true Authorization:"Bearer <TOKEN>"
+
+# 11. Delete todo item
+http DELETE :3001/todos/1/items/1 Authorization:"Bearer <TOKEN>"
+
+# 12. Logout (optional)
+http GET :3001/auth/logout
