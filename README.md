@@ -19,7 +19,7 @@ A university REST API project for managing a todo list with users, todos, and to
 3. Run `rails db:setup` to set up the database
 
 ## Running the server
-1. Start the Rails server with `rails server` on terminal (if port 3000 is in use, run rails server -p3001 or another port)
+1. Start the Rails server with `rails server` on terminal (if port 3000 is in use, run `rails server -p3001` or another port)
 2. The API runs in http://localhost:3000 or the port you chose
 
 
